@@ -12,7 +12,7 @@
 # finds its IRI as a subject (an FDP Index rejects a fetched IRI that nothing in it describes).
 <https://flair-gg.github.io/jbclm-fdp/fdp/index/contributors.ttl>
     a foaf:Document ;
-    dcterms:title "Contributors to Jbclm FDP" ;
+    dcterms:title "Contributors to JBCLM FAIR Data Point" ;
     dcterms:isPartOf <https://flair-gg.github.io/jbclm-fdp/fdp/index/catalog.ttl#fdp> .
 
 <https://flair-gg.github.io/jbclm-fdp/fdp/index/catalog.ttl#fdp>
