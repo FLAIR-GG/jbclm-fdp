@@ -579,7 +579,7 @@ this:service-iucn a dcat:DataService ;
             vcard:url <https://www.jardinbotanico-clm.com/banco-de-germoplasma> ] ;
     dcat:endpointDescription <https://jbclm.linkeddata.systems/api-local/swagger> ;
     dcat:endpointURL <https://jbclm.linkeddata.systems/api-local/IUCN_categories> ;
-    dcat:keyword "Endangement",
+    dcat:keyword "Endangerment",
         "IUCN",
         "at-risk species",
         "endangered" ;
