@@ -609,7 +609,6 @@ this:service-sparql a dcat:DataService ;
     dcat:endpointURL <https://jbclm.linkeddata.systems/repositories/germplasm> ;
     dcat:keyword "Germplasm",
         "SPARQL" ;
-    dcat:landingPage <https://jbclm.linkeddata.systems/swagger/?urls.primaryName=BGV%25252525252520Germplasm%25252525252520Server> ;
     dcat:servesDataset this:dataset ;
     dcat:theme edam:format_3790 ;
     ejp:personalData "false" ;
